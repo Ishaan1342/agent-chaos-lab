@@ -20,4 +20,4 @@ include = ["chaoslab*"]
 agent-chaos-lab = "chaoslab.__main__:main"
 
 [project.optional-dependencies]
-mcp = ["mcp==2.3.0"]
+mcp = ["mcp==2.4.0"]
